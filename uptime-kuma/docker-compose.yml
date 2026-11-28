@@ -6,6 +6,6 @@ services:
         volumes:
             - 'uptime-kuma:/app/data'
         container_name: uptime-kuma
-        image: 'louislam/uptime-kuma:1'
+        image: 'louislam/uptime-kuma:2.5.9'
 volumes:
     uptime-kuma: {}
